@@ -1,0 +1,309 @@
+
+/* =========================================
+   Dog Management System - Friendly Theme
+   ========================================= */
+
+.dms-dog-manager {
+    --dms-green: #75b99b;
+    --dms-green-dark: #478b6e;
+    --dms-cream: #fffaf0;
+    --dms-coral: #f28d78;
+    --dms-yellow: #f5d77e;
+    --dms-text: #394b42;
+
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 32px;
+    background: var(--dms-cream);
+    border-radius: 24px;
+    color: var(--dms-text);
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.dms-dog-manager *,
+.dms-dog-manager *::before,
+.dms-dog-manager *::after {
+    box-sizing: border-box;
+}
+
+.dms-dog-manager h2 {
+    font-size: 30px;
+    color: var(--dms-green-dark);
+    margin-bottom: 28px;
+}
+
+.dms-dog-manager h2::before {
+    content: "🐾 ";
+}
+
+.dms-dog-manager h3 {
+    color: var(--dms-green-dark);
+    font-size: 21px;
+    margin-top: 20px;
+}
+
+/* Dog profile cards */
+
+.dms-dog-item {
+    background: #ffffff;
+    border: 2px solid #e4eee6;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(57, 75, 66, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dms-dog-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(57, 75, 66, 0.10);
+}
+
+.dms-dog-item h3 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+.dms-dog-item p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+/* Forms */
+
+.dms-dog-manager form p {
+    margin-bottom: 18px;
+}
+
+.dms-dog-manager label {
+    display: inline-block;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.dms-dog-manager input[type="text"],
+.dms-dog-manager input[type="tel"],
+.dms-dog-manager input[type="date"],
+.dms-dog-manager select,
+.dms-dog-manager textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #dce9df;
+    border-radius: 12px;
+    background: #ffffff;
+    color: var(--dms-text);
+    font-size: 15px;
+    transition: border-color 0.2s ease;
+}
+
+.dms-dog-manager input:focus,
+.dms-dog-manager select:focus,
+.dms-dog-manager textarea:focus {
+    outline: none;
+    border-color: var(--dms-green);
+}
+
+/* Buttons */
+
+.dms-dog-manager button {
+    border: none;
+    border-radius: 30px;
+    padding: 12px 22px;
+    background: var(--dms-green);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.dms-dog-manager button:hover {
+    background: var(--dms-green-dark);
+    transform: translateY(-2px);
+}
+
+.dms-dog-item form button[type="submit"] {
+    margin-top: 8px;
+}
+
+.dms-dog-item form:last-child button {
+    background: var(--dms-coral);
+}
+
+.dms-dog-item form:last-child button:hover {
+    background: #dc725e;
+}
+
+/* Edit section */
+
+.dms-dog-item details {
+    margin-top: 20px;
+    padding: 14px;
+    background: #f4f9f4;
+    border-radius: 14px;
+}
+
+.dms-dog-item summary {
+    color: var(--dms-green-dark);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.dms-dog-item details form {
+    padding-top: 15px;
+}
+
+/* Notifications */
+
+.dms-dog-manager > p {
+    padding: 14px 18px;
+    background: #e6f4e9;
+    border-radius: 12px;
+    color: var(--dms-green-dark);
+}
+
+/* Separators */
+
+.dms-dog-item hr {
+    border: none;
+    border-top: 1px solid #e4eee6;
+    margin-top: 24px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .dms-dog-manager {
+        padding: 18px;
+        margin: 15px auto;
+        border-radius: 16px;
+    }
+
+    .dms-dog-manager h2 {
+        font-size: 25px;
+    }
+
+    .dms-dog-item {
+        padding: 18px;
+    }
+
+    .dms-dog-manager button {
+        width: 100%;
+        padding: 14px;
+    }
+}
+
+
+/* =========================================
+   Customer Dashboard
+   ========================================= */
+
+.dms-dashboard-header {
+    background: #e4f2e7;
+    padding: 28px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+}
+
+.dms-dashboard-header p:first-child {
+    color: #478b6e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.dms-dashboard-header h2 {
+    margin: 12px 0;
+}
+
+.dms-dashboard-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.dms-dashboard-nav a {
+    display: inline-block;
+    padding: 11px 18px;
+    border-radius: 30px;
+    background: #ffffff;
+    border: 2px solid #dce9df;
+    color: #478b6e;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.dms-dashboard-nav a:hover,
+.dms-dashboard-nav a.active {
+    background: #75b99b;
+    border-color: #75b99b;
+    color: #ffffff;
+}
+
+.dms-dashboard-content {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.dms-dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.dms-dashboard-card {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 22px;
+    background: #f4f9f4;
+    border: 2px solid #e4eee6;
+    border-radius: 18px;
+    color: #394b42;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dms-dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(57, 75, 66, 0.09);
+}
+
+.dms-dashboard-card span {
+    font-size: 30px;
+}
+
+.dms-dashboard-card strong {
+    color: #478b6e;
+    font-size: 19px;
+}
+
+.dms-dashboard-card small {
+    color: #65756a;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    .dms-dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .dms-dashboard-nav {
+        flex-direction: column;
+    }
+
+    .dms-dashboard-nav a {
+        text-align: center;
+    }
+
+    .dms-dashboard-content {
+        padding: 16px;
+    }
+}
+
